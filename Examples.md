@@ -1,3 +1,9 @@
+# Short part of examples
+
+Here is part of examples to work with SDK. To explore all features, just try to use ;-)
+
+**To avoid unhandled exceptions, first connect and pair (authenticate) Application with Mi Band 2.**
+
 ## Battery
 
 Battery property returns [BatteryState](https://github.com/AL3X1/Mi-Band-2-SDK/blob/master/MiBand2SDK/Models/BatteryState.cs) object. 
