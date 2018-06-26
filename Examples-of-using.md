@@ -38,8 +38,7 @@ To start simple heart rate measurement:
 int heartRate = await band.HeartRate.GetHeartRateAsync();
 ```
 
-If you need to work with heart rate in background and catch the measurement events:
-First you need to create your background task, then connect to Band from background task. Look at this sample:
+If you need to work with heart rate in background and catch the measurement events, you need to create your background task, then connect to Band from background task. Look at this sample:
 
 ```C#
 using System;
